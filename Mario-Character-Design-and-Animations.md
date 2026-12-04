@@ -1,8 +1,9 @@
 <html>
 <body>
 <!--StartFragment--><h1><span>Mario Character Design and Animations</span></h1><p><strong><span>Developed by:</span></strong><span> Prahalath Annapareddy</span></p><h2><span>Character Design</span></h2><p><span>Our group agreed to use a 32x32 pixel scale for the game's assets. I worked with Piskel-compatible pixel-art sprites to maintain consistency with the environment designed by my teammate.</span></p><p><span>The character uses a red hat, red shirt, blue overalls, skin tones and brown shoes to make Mario recognisable.</span></p><p><span>Eight different character sprites were imported into Greenfoot.</span></p>
+
 Sprite | Purpose
--- | --
+
 idle_right.png | Standing facing right
 idle_left.png | Standing facing left
 walk_right_1.png | First right walking frame

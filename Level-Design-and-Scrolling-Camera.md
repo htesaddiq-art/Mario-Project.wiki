@@ -1,6 +1,6 @@
-# Level Design and Scrolling Camera
+# Level Design, Scrolling camera and Sounds
 
-**Developed by:** [Team member name]
+**Developed by:** Tesaddiq Hussain
 
 ## Level Design
 
@@ -18,9 +18,16 @@ The Tile class is responsible for loading and displaying the environmental image
 
 A scrolling camera allows the game level to extend beyond the visible game window.
 
-The camera follows Mario by adjusting the horizontal positions of the environmental tiles and characters. Boundaries prevent the camera from scrolling beyond the level.
+The camera follows Mario by adjusting the horizontal positions of the environmental tiles and characters. Boundaries prevent the camera from scrolling beyond the level. This means that there is not a literal camera moving but it looks like there is to the player.
 
 When Mario reaches the final boss arena, the camera locks to allow the fight against Bowser to take place.
+
+## Sounds
+To add sounds to the game I had to download a wav file of the music I wanted. Then I had to tie the music to a variable in the code using the GreenfootSound class.
+
+I stored the audio in the sounds folder of the main project folder.
+
+I then had to add a method that plays the music when the run button is pressed. I did the same for the victory music as well. Using GreenfootSound I stored the file name victoryMusic variable. The game then checks to see if bowser is still in the game or not, once he leaves the game the victory music plays and the win message is shown.
 
 ## Programming Concepts
 
@@ -33,7 +40,9 @@ When Mario reaches the final boss arena, the camera locks to allow the fight aga
 
 ## Testing
 
-[Add actual level design and scrolling camera testing results here.]
+To test the system actually worked. I started the game and moved Mario. Once he reached the middle of the screen the view started to move, allowing Mario to traverse through the game. I then walked to the end of the level to make sure every part of the level appears correctly.
+
+To test the music all I had to do was play the game from start to finish to see if the audio plays.
 
 ## Development Challenges
 

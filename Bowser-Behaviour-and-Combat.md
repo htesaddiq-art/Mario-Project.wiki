@@ -1,6 +1,6 @@
 # Bowser Behaviour and Combat
 
-**Developed by:** [Team member name]
+**Developed by:** Rishad Hussain
 
 ## Boss Design
 

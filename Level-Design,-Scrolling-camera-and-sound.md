@@ -4,15 +4,15 @@
 
 ## Level Design
 
-The game environment consists of grass, dirt, bricks, pipes and platforms. Environmental sprites use a consistent 32x32 tile scale, with wider images used for pipes.
+The game level is made up of ground, dirt, bricks, pipes and floating grass platforms. This design is inspired by the original Mario game. At the end of the game the screen locks in the boss fight and a win message appears when the game is over.
 
-## Level Generation
+## Level creating
 
-The level is generated using a string array, where different characters represent different environmental objects.
+The level is made using a string array called map. It has rows and columns that helps the code pinpoint the x and y axis of each character in the list.
 
-Nested for loops are used to read the rows and columns of the level map and create the appropriate tiles.
+I use a loop to go through each row and then a nested loop within that to go through each column in that row. The code then looks at the character in that spot on the map and uses it to grab the correct tile to display. For example B = Brick.png.
 
-The Tile class is responsible for loading and displaying the environmental images.
+The Tile class is used to load up the correct image at the correct size. This allows the tile be displayed on the screen correctly.
 
 ## Scrolling Camera
 
@@ -33,6 +33,7 @@ I then had to add a method that plays the music when the run button is pressed. 
 
 - Arrays.
 - Nested for loops.
+- If statements.
 - Classes and objects.
 - Conditional statements.
 - Variables and methods.
@@ -48,4 +49,6 @@ To test the music all I had to do was play the game from start to finish to see 
 
 I encountered an issue when uploading the game to Github. When I redownloaded it and opened it the terminal would open and the game would not start. This was because some image files did not match the name I used in the code. Once I changed this the game worked. The same issue happened because of the audio files too. The same solution worked.
 
-Originally i planned on using a
+Originally i planned on using a loop to automatically place the ground. Then I would have had to place each platform manually with x and y values in different lines of code. This caused some issues as it made it difficult to pinpoint where the platforms should go. I decided to just redo the whole system entirely as it was causing too many issues. This lead me to creating a map that is read by the buildLevel() method.
+
+I also found another issue with the map. Specifically the tiles that were off the screen. When I tested it for the first time Mario would move to the next part of the map but the tiles did not show. This was because the screen was bound, meaning all the objects would just be on the edge of the map and once they went off screen they would not exist anymore. To fix this I added false to the super. Making it super(800, 400, 1, false). The false makes MyWorld unbound, meaning any objects off screen will still exist

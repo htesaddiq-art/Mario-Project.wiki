@@ -46,4 +46,6 @@ To test the music all I had to do was play the game from start to finish to see 
 
 ## Development Challenges
 
-[Explain any problems encountered during development and how they were resolved.]
+I encountered an issue when uploading the game to Github. When I redownloaded it and opened it the terminal would open and the game would not start. This was because some image files did not match the name I used in the code. Once I changed this the game worked. The same issue happened because of the audio files too. The same solution worked.
+
+Originally i planned on using a

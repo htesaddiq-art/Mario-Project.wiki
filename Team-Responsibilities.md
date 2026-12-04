@@ -1,8 +1,8 @@
 <html>
 <body>
 <!--StartFragment--><h1><span>Team Responsibilities</span></h1><p><span>At the beginning of the project, the main programming requirements were divided between the three team members. This allowed each member to focus on an individual area of the game before integrating their work into the main project.</span></p>
-Team member | Allocated responsibility
 
+Team member | Allocated responsibility
 
 Prahalath Annapareddy | Mario's movement, jumping, gravity, collision detection, character design, animations, health and damage detection
 

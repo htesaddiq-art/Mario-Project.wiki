@@ -4,7 +4,7 @@
 
 ## Boss Design
 
-Bowser acts as the final enemy in the game. His character uses a 64x64 pixel image, making him larger than Mario.
+Bowser acts as the final enemy in the game. His character uses a 64x64 pixel image created in Piskel, making him larger than Mario.
 
 ## Movement
 
@@ -28,7 +28,7 @@ When Bowser's health reaches zero, he is removed from the world. The MyWorld cla
 
 ## Testing
 
-[Add actual Bowser movement, health, combat and defeat testing results here.]
+When testing Version One of Bowser's code, the simple patrol worked fine and HP reduced only when Mario stomped Bowser's head as intended, the only problem was forgetting to add gravity to Bowser so he just floated in the air where he spawned.
 
 ## Future Improvements
 
